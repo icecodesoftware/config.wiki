@@ -1,1 +1,1 @@
-Welcome to the icecode.config wiki!
+[Documentation](https://github.com/marklester/icecode.config/wiki/Icecode-Config-Documentation)
