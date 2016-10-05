@@ -51,15 +51,25 @@ Example of a Key with an Empty String Validator:
  };
 ```
 #Observing Configuration Changes
-Clients can observer changes to the ConfigurationService by implemented Listener and subscribing to the service
+Clients can observer changes to the ConfigurationService by implementing the Listener and subscribing to the service.
 ```ceylon
 object listener1 satisfies Listener {
       shared actual void onChange(String key, String? val, ChangeType changeType) {
-        if (changeType == removed) {
-          removedCount++;
-        }
-      }
+    if (changeType == changed) {
+      print("key ``key`` changed to ``val``")
     }
+  }
+}
 configService.subscribe(listener1);
-
+configService.reload(...);
 ```
+
+##ChangeTypes
+* added 
+ *if the property didn't exist and now exists
+* changed 
+ * if the property exists but the value changed
+* removed 
+ * if the property existed but has been removed
+* error 
+ * if validation failed on reloading a given property
