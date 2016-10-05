@@ -66,7 +66,7 @@ configService.reload(...);
 
 ##ChangeTypes
 * added 
- *if the property didn't exist and now exists
+ * if the property didn't exist and now exists
 * changed 
  * if the property exists but the value changed
 * removed 
