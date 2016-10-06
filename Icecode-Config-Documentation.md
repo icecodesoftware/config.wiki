@@ -41,7 +41,7 @@ A default value if the property can't be converted
 A function used to validate the value after it has been converted
 
 ###What is Validation
-Validation is a follow on step after conversion to make sure the value of the property is valid. If it fails this check the internal map will not be updated. Additionally an error Event will be sent to any given listeners. Validation is only applied to properties that have a defined Key associated with it. The default validator just checks for existence
+Validation is a follow on step after conversion to make sure the value of the property is valid. If validation fails the internal map will not be updated. Additionally, an error event will be sent to all listners of the ConfigurationService. Validation is only applied to properties that have a defined Key associated with it. The default validator just checks for existence.
 Example of a Key with an Empty String Validator:
 ```ceylon
  value key1 = Key {
