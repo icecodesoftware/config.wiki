@@ -60,7 +60,7 @@ object listener1 satisfies Listener {
     }
   }
 }
-configService.subscribe(listener1);
+configService.addListener(listener1);
 configService.reload(...);
 ```
 
