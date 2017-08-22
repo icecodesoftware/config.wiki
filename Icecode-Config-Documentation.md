@@ -12,9 +12,9 @@ value val = config.getValueAs<String>("key");
 value val2 = config.getValue(key);
 ```
 
-#What is a Key
+# What is a Key
 A Key is object that contains all information related to managing a Property in the ConfigurationService
-##keyName
+## keyName
 The key to match on in the ConfigurationService can be anything accept a '='
 
 ## converter
