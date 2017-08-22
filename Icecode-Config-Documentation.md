@@ -66,10 +66,10 @@ configService.reload(...);
 
 ## ChangeTypes
 * added 
- * if the property didn't exist and now exists
+  * if the property didn't exist and now exists
 * changed 
- * if the property exists but the value changed
+  * if the property exists but the value changed
 * removed 
- * if the property existed but has been removed
+  * if the property existed but has been removed
 * error 
- * if validation failed on reloading a given property
+  * if validation failed on reloading a given property
