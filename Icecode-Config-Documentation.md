@@ -31,16 +31,16 @@ The PropertyConverter to convert the value from a String to the type defined in 
 * Boolean Converter 
  * ex. `true`
 
-##description
+## description
 Used to describe what the Key is used for. Defaults to no description
 
-##defaultValue
+## defaultValue
 A default value if the property can't be converted
 
-##validator
+## validator
 A function used to validate the value after it has been converted
 
-###What is Validation
+### What is Validation
 Validation is a follow on step after conversion to make sure the value of the property is valid. If validation fails the internal map will not be updated. Additionally, an error event will be sent to all listners of the ConfigurationService. Validation is only applied to properties that have a defined Key associated with it. The default validator just checks for existence.
 Example of a Key with an Empty String Validator:
 ```ceylon
@@ -50,7 +50,7 @@ Example of a Key with an Empty String Validator:
       validator = (String key, String val) => if (!val.empty) then null else ErrorMessage("String is empty"); 
  };
 ```
-#Observing Configuration Changes
+# Observing Configuration Changes
 Clients can observer changes to the ConfigurationService by implementing the Listener and subscribing to the service.
 ```ceylon
 object listener1 satisfies Listener {
@@ -64,7 +64,7 @@ configService.addListener(listener1);
 configService.reload(...);
 ```
 
-##ChangeTypes
+## ChangeTypes
 * added 
  * if the property didn't exist and now exists
 * changed 
